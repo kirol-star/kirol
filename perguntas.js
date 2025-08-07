@@ -1,23 +1,23 @@
 criaCartao(
-    'Programação',
-    'O que é Python?',
-    'O Python é uma linguagem de programação'
+    'Meio ambiente',
+    'O que é meio meio ambiente?',
+    'O meio ambiente é um conjunto de elementos naturais, solo, água, ar, fauna e flora'
 )
 
 criaCartao(
-    'Geografia',
-    'Qual a capital da França?',
-    'A capital da França é Paris'
+    'Artes',
+    'O que é artes?',
+    'É uma forma de de expressão humana que envolve acriação de obras, forma ou objetos'
 )
 
 criaCartao(
-    'Programação',
-    'O que é uma função?',
-    'Uma função é um bloco de código que executa alguma tarefa'
+    'História',
+    'Qual é a função da história?',
+    'Compreender o passado para entender o presente e construir o futuro'
 )
 
 criaCartao(
-    'Lingua inglesa',
-    'Como se diz oi em Inglês?',
-    'Oi em ingles é HI (RAI)'
+    'Matemática',
+    'Como a matemática é util para os estudos?',
+    'Desenvolve o raciocínio lógico, a capacidade de resolução de problemas e habilidades de análise, interpretação e formulação de hipóteses'
 )
